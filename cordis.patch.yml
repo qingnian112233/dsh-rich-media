@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-rich-media
+      name: '@local/dsh-rich-media'
+      config: {}

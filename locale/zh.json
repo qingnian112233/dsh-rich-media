@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "富媒体消息",
+    "description": "让助手用显式 dsh-ui 文档生成可组合的报告、图表、任务面板、媒体、代码和交互表单；普通聊天保持不变。",
+    "detail": "docs/DETAIL.md"
+  }
+}

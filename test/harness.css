@@ -1,0 +1,7 @@
+/* 仅用于隔离测试实际构建产物；不是 DSH 中的页面或预览交付。 */
+:root { color-scheme: light; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; }
+body { margin: 0; padding: 28px; background: #f3f5fa; color: #182033; }
+.harness-root { max-width: 920px; margin: 0 auto; display: flex; flex-direction: column; gap: 34px; }
+.harness-label { font: 650 11px/1.4 ui-monospace,monospace; letter-spacing: .1em; text-transform: uppercase; color: #6a7690; margin-bottom: 8px; }
+body[data-theme=dark] { color-scheme: dark; background: #111827; color: #e6ebf5; }
+.lightbox-placeholder { display: none; }

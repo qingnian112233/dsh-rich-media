@@ -1,0 +1,12 @@
+# 本地依赖不进入仓库，安装后由 npm ci 还原。
+node_modules/
+
+# 构建时生成：lib 作为可直接安装的发布产物提交，这两个是临时/派生物。
+src/client/katex-css.generated.ts
+test/harness.bundle.js
+
+# 测试与编辑器缓存。
+*.log
+.DS_Store
+Thumbs.db
+.superpowers/

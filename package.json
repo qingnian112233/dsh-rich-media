@@ -1,0 +1,54 @@
+{
+  "name": "@local/dsh-rich-media",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Structured rich-media replies for DSH Web: reports, charts, tasks, media, code and interactive panels.",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "locale/*.json",
+    "docs",
+    "PRODUCT.md",
+    "README.md",
+    "icon.svg",
+    "cordis.patch.yml"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test test/*.test.mjs",
+    "check": "node scripts/build.mjs && node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "dompurify": "^3.3.1",
+    "echarts": "^6.0.0",
+    "katex": "^0.16.28",
+    "mermaid": "^11.12.2",
+    "yaml": "^2.8.2",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

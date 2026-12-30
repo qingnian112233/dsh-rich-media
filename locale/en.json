@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Rich media messages",
+    "description": "Lets replies render structured dsh-ui reports, charts, task boards, media, code and interactive forms while ordinary chat stays unchanged.",
+    "detail": "docs/DETAIL.md"
+  }
+}
